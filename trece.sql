@@ -1,0 +1,1 @@
+select id,nombre from juegos where nombre="Among Us";
